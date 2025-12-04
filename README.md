@@ -1,6 +1,6 @@
 ## Hey there 👋
 
-I'm Dai, a recent BCIS graduate based in Auckland, New Zealand.
+I'm Dai, a recent Auckland University of Technology Computer Science graduate based in Auckland, New Zealand.
 
 I usually start projects when wanting to learn something new, or when I have an interesting idea that I could not find elsewhere.
 
